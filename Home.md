@@ -1,0 +1,3 @@
+Welcome to the playground wiki!
+
+Let's just play around a little bit and see what can be done...
